@@ -1,0 +1,19 @@
+# Entorno virtual
+mascotas/
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables de entorno y configuración sensible
+.env
+instance/
+
+# IDEs
+.vscode/
+.idea/
